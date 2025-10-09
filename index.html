@@ -56,7 +56,7 @@
         
         nav {
             backdrop-filter: blur(10px);
-            background: rgba(255, 255, 255, 0.95);
+            background: #295BA9;
         }
         
         .hero-image-container {
@@ -77,7 +77,7 @@
 <body class="text-gray-800">
     <!-- Navigation -->
     <nav class="fixed w-full top-0 z-50 shadow-sm">
-        <div class="container mx-auto px-6 py-4">
+        <div class="container mx-auto px-4 py-4">
             <div class="flex items-center justify-between">
                 <div class="flex items-center space-x-3">
                     <img src="logo.png" alt="Prime Touch Logo" class="h-20 w-auto">
@@ -85,36 +85,38 @@
                 
                 <!-- Mobile menu button -->
                 <button type="button" class="md:hidden p-2 rounded-md text-gray-600 hover:text-gray-900 focus:outline-none" onclick="toggleMobileMenu()">
-                    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="white">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
                     </svg>
                 </button>
 
                 <!-- Desktop menu -->
                 <div class="hidden md:flex space-x-8">
-                    <a href="#home" class="text-gray-700 hover:text-blue-600 transition">HOME</a>
-                    <a href="#about" class="text-gray-700 hover:text-blue-600 transition">ABOUT</a>
-                    <a href="#services" class="text-gray-700 hover:text-blue-600 transition">SERVICES</a>
-                    <a href="#why-us" class="text-gray-700 hover:text-blue-600 transition">WHY US</a>
-                    <a href="#contact" class="text-gray-700 hover:text-blue-600 transition">CONTACT</a>
+                    <a href="#home" class="text-white hover:text-blue-600 transition">HOME</a>
+                    <a href="#about" class="text-white hover:text-blue-600 transition">ABOUT</a>
+                    <a href="#services" class="text-white hover:text-blue-600 transition">SERVICES</a>
+                    <a href="#why-us" class="text-white hover:text-blue-600 transition">WHY US</a>
+                    <a href="#contact" class="text-white hover:text-blue-600 transition">CONTACT</a>
                 </div>
 
                 <!-- Mobile menu -->
-                <div id="mobileMenu" class="fixed inset-0 bg-white z-50 hidden md:hidden">
-                    <div class="flex justify-between items-center p-6 border-b">
-                        <img src="https://primetouch.herdteam.vercel.app/images/logo.png" alt="Prime Touch Logo" class="h-16 w-auto">
+                <div id="mobileMenu" class="fixed inset-0 bg-[#295BA9] z-50 hidden md:hidden">
+                    <div class="flex items-center justify-between p-4">
+                        <div class="flex items-center space-x-4">
+                            <img src="logo.png" alt="Prime Touch Logo" class="h-20 w-auto">
+                        </div>
                         <button type="button" class="p-2 text-gray-600 hover:text-gray-900 focus:outline-none" onclick="toggleMobileMenu()">
-                            <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="white">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
                             </svg>
                         </button>
                     </div>
-                    <div class="p-6 space-y-6">
-                        <a href="#home" class="block text-lg text-gray-700 hover:text-blue-600 transition" onclick="toggleMobileMenu()">HOME</a>
-                        <a href="#about" class="block text-lg text-gray-700 hover:text-blue-600 transition" onclick="toggleMobileMenu()">ABOUT</a>
-                        <a href="#services" class="block text-lg text-gray-700 hover:text-blue-600 transition" onclick="toggleMobileMenu()">SERVICES</a>
-                        <a href="#why-us" class="block text-lg text-gray-700 hover:text-blue-600 transition" onclick="toggleMobileMenu()">WHY US</a>
-                        <a href="#contact" class="block text-lg text-gray-700 hover:text-blue-600 transition" onclick="toggleMobileMenu()">CONTACT</a>
+                    <div class="p-6 space-y-6 bg-white ">
+                        <a href="#home" class="block text-lg text-black hover:text-blue-600 transition" onclick="toggleMobileMenu()">HOME</a>
+                        <a href="#about" class="block text-lg text-black hover:text-blue-600 transition" onclick="toggleMobileMenu()">ABOUT</a>
+                        <a href="#services" class="block text-lg text-black hover:text-blue-600 transition" onclick="toggleMobileMenu()">SERVICES</a>
+                        <a href="#why-us" class="block text-lg text-black  hover:text-blue-600 transition" onclick="toggleMobileMenu()">WHY US</a>
+                        <a href="#contact" class="block text-lg text-black  hover:text-blue-600 transition" onclick="toggleMobileMenu()">CONTACT</a>
                     </div>
                 </div>
             </div>
@@ -402,7 +404,7 @@
                             </svg>
                         </div>
                         <h3 class="text-xl font-bold text-gray-900 mb-4">Email Us</h3>
-                        <a href="mailto:miraclejasper111@gmail.com" class="text-blue-600 hover:text-blue-700 transition">miraclejasper111@gmail.com</a>
+                        <a href="mailto:miraclejasper111@gmail.com" class="text-blue-600 hover:text-blue-700 transition">Primetouchcleaningsvc<br/>@gmail.com</a>
                     </div>
 
                     <div class="bg-white rounded-lg shadow-lg p-8 text-center" data-aos="fade-up" data-aos-delay="200">
@@ -412,7 +414,7 @@
                             </svg>
                         </div>
                         <h3 class="text-xl font-bold text-gray-900 mb-4">Call Us</h3>
-                        <a href="tel:+2349025433007" class="text-blue-600 hover:text-blue-700 transition">+234 902 543 3007</a>
+                        <a href="tel:+2349025433007" class="text-blue-600 hover:text-blue-700 transition">+234 901 271 1553</a>
                     </div>
                 </div>
 
@@ -429,7 +431,7 @@
                                 <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
                             </svg>
                         </a>
-                        <a href="https://instagram.com/primetouchcleaningsvc" target="_blank" class="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-lg hover:bg-pink-600 hover:text-white transition">
+                        <a href="https://www.instagram.com/primetouchcleaningsvc?igsh=MXd1YTd0eG1laWZvNA%3D%3D&utm_source=qr" target="_blank" class="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-lg hover:bg-pink-600 hover:text-white transition">
                             <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
                                 <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.645.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
                             </svg>
@@ -470,7 +472,7 @@
                             <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
                         </svg>
                     </a>
-                    <a href="https://instagram.com/primetouchcleaningsvc" target="_blank" class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center hover:bg-pink-400 hover:text-white transition">
+                    <a href="https://www.instagram.com/primetouchcleaningsvc?igsh=MXd1YTd0eG1laWZvNA%3D%3D&utm_source=qr" target="_blank" class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center hover:bg-pink-400 hover:text-white transition">
                         <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
                             <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.645.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
                         </svg>
@@ -530,10 +532,10 @@
         window.addEventListener('scroll', function() {
             const nav = document.querySelector('nav');
             if (window.scrollY > 50) {
-                nav.style.background = 'rgba(255, 255, 255, 0.98)';
+                <!-- nav.style.background = 'rgba(255, 255, 255, 0.98)'; -->
                 nav.style.boxShadow = '0 4px 6px rgba(0, 0, 0, 0.1)';
             } else {
-                nav.style.background = 'rgba(255, 255, 255, 0.95)';
+              
                 nav.style.boxShadow = '0 1px 3px rgba(0, 0, 0, 0.1)';
             }
         });
